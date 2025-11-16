@@ -1,0 +1,55 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Fortran module files
+*.mod
+*.smod
+
+# Compiled Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+.vscode
+
+*.uvguix.*
+/Middlewares
+/Drivers
+*.orig
+*.crf
+*.hex
+*.sct
+/MDK-ARM
+JLinkLog.txt
+
+Makefile
+*.cmake
+CMakeCache.txt
+
+CMakeFiles
+build
+bin
+lib
+*.uvoptx
+*.uvprojx
